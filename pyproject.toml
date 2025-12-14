@@ -22,10 +22,10 @@ dependencies = [
 [tool.ruff.lint]
 select = ["E", "F", "I", "W", "N", "UP"]
 # Ignore ML/sklearn naming conventions (X, y, X_train, etc.)
-ignore = ["N803", "N806"]
+ignore = ["N803", "N806", "N816", "N812"]
 
 [tool.ruff]
-line-length = 79
+line-length = 120
 
 [tool.ruff.format]
 quote-style = "double"
