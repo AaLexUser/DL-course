@@ -17,15 +17,25 @@ dependencies = [
     "pandas>=2.3.3",
     "scikit-learn>=1.8.0",
     "torch>=2.9.1",
+    "pytorch-lightning>=2.0.0",
+    "torchmetrics>=1.0.0",
+    "torchvision>=0.20.0",
+    "tensorboard>=2.15.0",
+    "tabulate>=0.9.0",
+    "kagglehub>=0.4.0",
+    "datasets>=4.5.0",
+    "transformers[torch]>=4.57.6",
+    "evaluate>=0.4.6",
+    "peft>=0.18.1",
 ]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "W", "N", "UP"]
 # Ignore ML/sklearn naming conventions (X, y, X_train, etc.)
-ignore = ["N803", "N806"]
+ignore = ["N803", "N806", "N816", "N812"]
 
 [tool.ruff]
-line-length = 79
+line-length = 120
 
 [tool.ruff.format]
 quote-style = "double"
@@ -37,4 +47,5 @@ dev = [
     "pre-commit>=4.3.0",
     "ruff>=0.14.3",
     "ipykernel>=7.1.0",
+    "ipywidgets>=8.1.8",
 ]
