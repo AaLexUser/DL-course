@@ -1,0 +1,13 @@
+batch_size: 128
+data_dir: ./data
+hidden_dim: 64
+in_channels: 1
+lr: 0.001
+mean: 0.286
+num_classes: 10
+num_workers: 11
+persistent_workers: true
+seed: 42
+std: 0.353
+val_size: 10000
+weight_decay: 0.01

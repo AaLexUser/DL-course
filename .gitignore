@@ -57,3 +57,6 @@ AGENTS.md
 
 # MacOS
 .DS_Store
+
+# Project specific files
+notebooks/data/
