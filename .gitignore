@@ -62,3 +62,7 @@ AGENTS.md
 notebooks/data/
 checkpoints/
 hw_3_logs/
+
+lightning_logs/
+logs/
+models/

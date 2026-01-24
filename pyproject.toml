@@ -27,6 +27,7 @@ dependencies = [
     "transformers[torch]>=4.57.6",
     "evaluate>=0.4.6",
     "peft>=0.18.1",
+    "seaborn>=0.13.2",
 ]
 
 [tool.ruff.lint]
@@ -39,6 +40,10 @@ line-length = 120
 
 [tool.ruff.format]
 quote-style = "double"
+
+[tool.mypy]
+python_version = "3.12"
+ignore_missing_imports = true
 
 [dependency-groups]
 dev = [
