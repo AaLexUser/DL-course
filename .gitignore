@@ -57,3 +57,12 @@ AGENTS.md
 
 # MacOS
 .DS_Store
+
+# Project specific files
+notebooks/data/
+checkpoints/
+hw_3_logs/
+
+lightning_logs/
+logs/
+models/
